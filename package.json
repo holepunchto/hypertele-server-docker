@@ -1,0 +1,12 @@
+{
+  "name": "hypertele-server-docker",
+  "version": "1.2.0-r0",
+  "description": "Docker image for hypertele-server",
+  "private": true,
+  "scripts": {
+    "start": "node ./node_modules/hypertele/server.js"
+  },
+  "dependencies": {
+    "hypertele": "^1.2.0"
+  }
+}
